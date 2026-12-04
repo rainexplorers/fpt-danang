@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "official": true,
+  "capture_date": "2026-12-04",
+  "slot": "school_noon",
+  "scheduled_local_time": "11:45",
+  "captured_at": "2026-12-04T12:35:35+07:00",
+  "location": {
+    "name": "FPT School Da Nang",
+    "requested_latitude": 15.979408,
+    "requested_longitude": 108.260602,
+    "timezone": "Asia/Ho_Chi_Minh"
+  },
+  "window": {
+    "start": "2026-12-04T12:00+07:00",
+    "end": "2026-12-05T12:00+07:00",
+    "hours": 24
+  },
+  "purpose": "Compare with school rain gauge around 12:00",
+  "aggregation": "rolling_24h",
+  "forecast_mm": {
+    "gfs": 0.4,
+    "ecmwf": 3.2,
+    "cma": null
+  },
+  "model_details": {
+    "gfs": {
+      "mm": 0.4,
+      "method": "Sum of Open-Meteo 1-hour precipitation bins",
+      "coverage_hours": 24.0,
+      "bins_used": 24
+    },
+    "ecmwf": {
+      "mm": 3.2,
+      "method": "Sum of Open-Meteo 1-hour precipitation bins",
+      "coverage_hours": 24.0,
+      "bins_used": 24
+    },
+    "cma": {
+      "mm": null,
+      "method": "unavailable",
+      "coverage_hours": 0.0,
+      "bins_used": 0
+    }
+  },
+  "quality_check": {
+    "tolerance_mm": 0.2,
+    "calendar_day_cross_check": {
+      "gfs": {
+        "daily_mm": 0.6,
+        "derived_calendar_day_mm": 0.6,
+        "difference_mm": 0.0,
+        "coverage_hours": 24.0,
+        "passed": true
+      },
+      "ecmwf": {
+        "daily_mm": 7.6,
+        "derived_calendar_day_mm": 7.6,
+        "difference_mm": 0.0,
+        "coverage_hours": 24.0,
+        "passed": true
+      },
+      "cma": {
+        "daily_mm": null,
+        "derived_calendar_day_mm": 1.5,
+        "difference_mm": null,
+        "coverage_hours": 18.0,
+        "passed": false
+      }
+    },
+    "failed_models": [
+      "cma"
+    ],
+    "status": "partial_or_warning"
+  },
+  "source_grid_cells": {
+    "gfs": {
+      "latitude": 15.873741,
+      "longitude": 108.28125,
+      "elevation_m": 6.0
+    },
+    "ecmwf": {
+      "latitude": 15.99297,
+      "longitude": 108.22138,
+      "elevation_m": 6.0
+    },
+    "cma": {
+      "latitude": 15.9375,
+      "longitude": 108.25,
+      "elevation_m": 6.0
+    }
+  },
+  "errors": {
+    "cma": "Only 6.00 h coverage for school_noon"
+  },
+  "source": "Open-Meteo"
+}
