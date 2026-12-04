@@ -221,4 +221,5 @@ capture_date,slot,scheduled_local_time,captured_at,window_start,window_end,aggre
 2026-12-03,vrain_evening,18:45,2026-12-03T20:51:47+07:00,2026-12-03T19:00+07:00,2026-12-04T19:00+07:00,rolling_24h,1.00,6.00,,partial_or_warning
 2026-12-04,midnight_daily,00:00,2026-12-04T01:33:07+07:00,2026-12-04T00:00+07:00,2026-12-05T00:00+07:00,direct_daily,1.40,3.80,,partial_or_warning
 2026-12-04,school_noon,11:45,2026-12-04T12:35:35+07:00,2026-12-04T12:00+07:00,2026-12-05T12:00+07:00,rolling_24h,0.40,3.20,,partial_or_warning
+2026-12-05,midnight_daily,00:00,2026-12-05T06:36:04+07:00,2026-12-05T00:00+07:00,2026-12-06T00:00+07:00,direct_daily,0.00,0.00,0.00,ok
 2026-12-05,vrain_evening,18:45,2026-12-05T02:54:35+07:00,2026-12-05T19:00+07:00,2026-12-06T19:00+07:00,rolling_24h,0.00,0.00,0.00,ok
