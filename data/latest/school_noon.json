@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "official": true,
-  "capture_date": "2026-12-06",
+  "capture_date": "2026-12-07",
   "slot": "school_noon",
   "scheduled_local_time": "11:45",
-  "captured_at": "2026-12-06T20:58:10+07:00",
+  "captured_at": "2026-12-07T23:21:59+07:00",
   "location": {
     "name": "FPT School Da Nang",
     "requested_latitude": 15.979408,
@@ -12,8 +12,8 @@
     "timezone": "Asia/Ho_Chi_Minh"
   },
   "window": {
-    "start": "2026-12-06T12:00+07:00",
-    "end": "2026-12-07T12:00+07:00",
+    "start": "2026-12-07T12:00+07:00",
+    "end": "2026-12-08T12:00+07:00",
     "hours": 24
   },
   "purpose": "Compare with school rain gauge around 12:00",
