@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "official": true,
-  "capture_date": "2026-12-07",
+  "capture_date": "2026-12-08",
   "slot": "vrain_evening",
   "scheduled_local_time": "18:45",
-  "captured_at": "2026-12-07T02:30:02+07:00",
+  "captured_at": "2026-12-08T07:47:48+07:00",
   "location": {
     "name": "FPT School Da Nang",
     "requested_latitude": 15.979408,
@@ -12,26 +12,26 @@
     "timezone": "Asia/Ho_Chi_Minh"
   },
   "window": {
-    "start": "2026-12-07T19:00+07:00",
-    "end": "2026-12-08T19:00+07:00",
+    "start": "2026-12-08T19:00+07:00",
+    "end": "2026-12-09T19:00+07:00",
     "hours": 24
   },
   "purpose": "Compare with VRain 19:00-19:00 rain day",
   "aggregation": "rolling_24h",
   "forecast_mm": {
-    "gfs": 0.0,
-    "ecmwf": 0.2,
+    "gfs": 0.3,
+    "ecmwf": 0.9,
     "cma": 0.0
   },
   "model_details": {
     "gfs": {
-      "mm": 0.0,
+      "mm": 0.3,
       "method": "Sum of Open-Meteo 1-hour precipitation bins",
       "coverage_hours": 24.0,
       "bins_used": 24
     },
     "ecmwf": {
-      "mm": 0.2,
+      "mm": 0.9,
       "method": "Sum of Open-Meteo 1-hour precipitation bins",
       "coverage_hours": 24.0,
       "bins_used": 24
