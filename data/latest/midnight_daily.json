@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "official": true,
-  "capture_date": "2026-12-14",
+  "capture_date": "2026-12-15",
   "slot": "midnight_daily",
   "scheduled_local_time": "00:00",
-  "captured_at": "2026-12-14T13:52:16+07:00",
+  "captured_at": "2026-12-15T20:05:56+07:00",
   "location": {
     "name": "FPT School Da Nang",
     "requested_latitude": 15.979408,
@@ -12,32 +12,32 @@
     "timezone": "Asia/Ho_Chi_Minh"
   },
   "window": {
-    "start": "2026-12-14T00:00+07:00",
-    "end": "2026-12-15T00:00+07:00",
+    "start": "2026-12-15T00:00+07:00",
+    "end": "2026-12-16T00:00+07:00",
     "hours": 24
   },
   "purpose": "Calendar-day baseline (00:00-24:00)",
   "aggregation": "direct_daily",
   "forecast_mm": {
-    "gfs": 3.2,
-    "ecmwf": 4.5,
-    "cma": 1.7
+    "gfs": 8.2,
+    "ecmwf": 5.0,
+    "cma": 3.7
   },
   "model_details": {
     "gfs": {
-      "mm": 3.2,
+      "mm": 8.2,
       "method": "Open-Meteo daily precipitation_sum",
       "coverage_hours": 24.0,
       "bins_used": null
     },
     "ecmwf": {
-      "mm": 4.5,
+      "mm": 5.0,
       "method": "Open-Meteo daily precipitation_sum",
       "coverage_hours": 24.0,
       "bins_used": null
     },
     "cma": {
-      "mm": 1.7,
+      "mm": 3.7,
       "method": "Open-Meteo daily precipitation_sum",
       "coverage_hours": 24.0,
       "bins_used": null
@@ -47,22 +47,22 @@
     "tolerance_mm": 0.2,
     "calendar_day_cross_check": {
       "gfs": {
-        "daily_mm": 3.2,
-        "derived_calendar_day_mm": 3.2,
+        "daily_mm": 8.2,
+        "derived_calendar_day_mm": 8.2,
         "difference_mm": 0.0,
         "coverage_hours": 24.0,
         "passed": true
       },
       "ecmwf": {
-        "daily_mm": 4.5,
-        "derived_calendar_day_mm": 4.5,
+        "daily_mm": 5.0,
+        "derived_calendar_day_mm": 5.0,
         "difference_mm": 0.0,
         "coverage_hours": 24.0,
         "passed": true
       },
       "cma": {
-        "daily_mm": 1.7,
-        "derived_calendar_day_mm": 1.7,
+        "daily_mm": 3.7,
+        "derived_calendar_day_mm": 3.7,
         "difference_mm": 0.0,
         "coverage_hours": 24.0,
         "passed": true
